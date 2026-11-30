@@ -1,4 +1,11 @@
+![Banner](screenshots/repo_banner.png)
+
 # Phantasy Star IV — Arabic Localization (تعريب فانتاسي ستار 4)
+
+[![Release](https://img.shields.io/github/v/release/gn754061-design/phantasy-star-iv-arabic?label=Download%20BPS%20Patch&color=blue)](https://github.com/gn754061-design/phantasy-star-iv-arabic/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Sega%20Mega%20Drive-informational.svg)]()
+[![Language: Arabic](https://img.shields.io/badge/Language-Arabic%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-gold.svg)]()
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 تعريب عربي متكامل وهندسة عكسية للعبة **Phantasy Star IV: The End of the Millennium** لجهاز **Sega Genesis / Mega Drive**، يتضمن ترجمة كاملة للحوارات (9,905 سطر)، خط حوار عربي 8×16 واضح بدقة 1 بكسل، خط قوائم 8×8 مصمّم يدوياً بخط أساس موحّد، شاشة بداية معرّبة بخلفية شفافة، ورقعة **BPS** قانونية جاهزة للتطبيق.
 
